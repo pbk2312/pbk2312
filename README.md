@@ -6,7 +6,7 @@
 
   <!-- Profile Title -->
   <h1 align="center">👋 안녕하세요</h1>
-  <p align="center">인천대학교 정보통신공학과 재학 중 | 2025년 8월 졸업 예정</p>
+  <p align="center">인천대학교 정보통신공학과 재학 중 | 2025년 8월 졸업</p>
 
   <!-- Badges -->
   <p align="center">
