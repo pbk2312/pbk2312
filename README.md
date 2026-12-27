@@ -6,7 +6,6 @@
 </p>
 
 아름다운가게 [나눔플랫폼](https://share.beautifulstore.org)의 백엔드를 Go 로 개발하고 운영합니다.
-느린 조회를 로그와 실행 계획으로 추적해 고치는 일을 가장 많이 합니다.
 
 [Email](mailto:parkyuhan0525@gmail.com) · [Velog](https://velog.io/@pbk2312)
 
