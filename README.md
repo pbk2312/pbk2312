@@ -1,60 +1,49 @@
-<!-- Updated README with polished, aesthetic design -->
-
-<div align="center">
-  <!-- Shiny Header Waves -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header&text=&fontSize=0" width="100%"/>
-
-  <!-- Profile Title -->
-  <h1 align="center">👋 안녕하세요</h1>
-  <p align="center">인천대학교 정보통신공학과 2025년 8월 졸업</p>
-
-  <!-- Badges -->
-  <p align="center">
-    <a href="https://www.python.org/">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    </a>
-    <a href="https://spring.io/projects/spring-boot">
-      <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-    </a>
-    <a href="https://www.java.com/">
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-    </a>
-    <a href="https://github.com/pbk2312">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=100&section=footer&text=&fontSize=0" width="100%"/>
-</div>
-
-
-
-
----
-
-## 🛠️ 기술 스택
-
-| 프론트엔드    | 백엔드                                   | 데이터베이스 | DevOps              |
-| -------------- | ---------------------------------------- | ------------ | ------------------- |
-| HTML, CSS, JavaScript      | Java, Kotlin       | MySQL,MariaDB        | Docker              |
-| Thymeleaf     |                          Spring Boot | Redis,Caffeine Cache        | Git, GitHub Actions |
-|                React|                             Spring Security, Spring Data JPA|              | AWS |
-
----
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pbk2312&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pbk2312&layout=compact&theme=radical" alt="Top Languages" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="박유한, 백엔드 개발자. 원인을 끝까지 파악하고, 서비스를 멈추지 않고 고칩니다">
+</picture>
 </p>
 
----
+아름다운가게 [나눔플랫폼](https://share.beautifulstore.org)의 백엔드를 Go 로 개발하고 운영합니다.
+느린 조회를 로그와 실행 계획으로 추적해 고치는 일을 가장 많이 합니다.
 
-## 🤝 연락하기
+[Email](mailto:parkyuhan0525@gmail.com) · [Velog](https://velog.io/@pbk2312)
 
-<p align="center">
-  <a href="mailto:pbk2312@inu.ac.kr">✉️ 이메일 보내기</a> |
-  <a href="https://velog.io/@pbk2312" target="_blank">✍️ 벨로그 방문하기</a>
-</p>
+## 하는 일
 
-<!-- Proudly created with love ❤️ -->
+**아름다운가게** 플랫폼사업팀 백엔드 개발자 · 2026.01 ~ 재직 중
+
+| 개선한 것 | 한 일 | 결과 |
+|---|---|---|
+| 어드민 기부 조회 | 요청마다 수백만 행을 집계하던 조인 제거 | p50 수십 초 → **8~16ms** |
+| 매장소식 목록 | 조회된 10건만 집계하도록 쿼리 변경 | 5.27초 → **4.4ms** |
+| 회원 이력 조회 | 조회가 몰리던 컬럼에 인덱스 추가 | p50 1.2초 → **7~8ms** |
+| 본인인증 처리 | 누락된 유니크 인덱스를 찾아 전체 스캔 제거 | p50 1.5초 → **127ms** |
+| 캠페인 목록 이미지 | S3 이벤트와 Lambda 로 WebP 자동 변환 | 3.21MB → **270KB** |
+
+그 밖에 한 일
+
+- 개인정보 암호화 방식을 서비스 중단 없이 전환
+- 도메인 경계를 어기면 CI 가 실패하도록 정적 분석 테스트와 린트 규칙 도입
+- HashiCorp Vault 구축, Grafana 기반 DB 알림 구축
+
+## 기술
+
+- **실무**: Go, Echo, xorm, GORM, MySQL, Redis
+- **인프라**: AWS (EKS, RDS, S3, Lambda, SQS, CloudFront), Docker, Kubernetes, Helm, Vault, GitLab CI, Grafana
+- **개인·팀 프로젝트**: Kotlin, Java, Spring Boot, JPA
+
+## 프로젝트
+
+**[ieum](https://github.com/pbk2312/ieum)** · 개발 중<br>
+모임, 장소, 코스 서비스 백엔드. 서비스별로 DB 를 나누고, 헥사고날 의존 방향을 ArchUnit 으로 검사합니다.<br>
+<sub>Kotlin, Spring Boot 4, MySQL</sub>
+
+**[DevTalk](https://github.com/pbk2312/orgTalk)**<br>
+GitHub 계정 기반 실시간 채팅. Redis Pub/Sub 으로 여러 채팅 서버의 메시지를 동기화합니다.<br>
+<sub>Java, Spring Boot, MySQL, MongoDB, Redis</sub>
+
+**[Deal4U](https://github.com/pbk2312/WEB5_7_4Please_BE)** · 팀 프로젝트<br>
+실시간 입찰 중고 경매 플랫폼. 프로그래머스 백엔드 데브코스 최종 프로젝트입니다.<br>
+<sub>Java, Spring Boot, MySQL</sub>
