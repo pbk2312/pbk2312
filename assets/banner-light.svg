@@ -5,10 +5,10 @@
   <text x="1144" y="94" font-size="28" font-weight="600" text-anchor="end" fill="#007D9C">Backend Developer · Go</text>
   <text x="56" y="160" font-size="30" fill="#1F2328">원인을 끝까지 파악하고, 서비스를 멈추지 않고 고칩니다</text>
   <line x1="56" y1="208" x2="1144" y2="208" stroke="#D1D9E0" stroke-width="2"/>
-  <text x="56" y="258" font-size="24" fill="#59636E">회원 이력 조회 p50</text>
+  <text x="56" y="258" font-size="24" fill="#59636E">API 응답 시간 p50</text>
   <text x="56" y="312" font-size="40" font-weight="700" fill="#007D9C"><tspan font-size="28" font-weight="400" fill="#59636E">1.2s → </tspan>7~8ms</text>
-  <text x="420" y="258" font-size="24" fill="#59636E">매장소식 목록 쿼리</text>
+  <text x="420" y="258" font-size="24" fill="#59636E">쿼리 실행 시간</text>
   <text x="420" y="312" font-size="40" font-weight="700" fill="#007D9C"><tspan font-size="28" font-weight="400" fill="#59636E">5.27s → </tspan>4.4ms</text>
-  <text x="784" y="258" font-size="24" fill="#59636E">캠페인 목록 이미지</text>
+  <text x="784" y="258" font-size="24" fill="#59636E">화면 이미지 용량</text>
   <text x="784" y="312" font-size="40" font-weight="700" fill="#007D9C"><tspan font-size="28" font-weight="400" fill="#59636E">3.21MB → </tspan>270KB</text>
 </svg>
