@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <title id="t">박유한, 백엔드 개발자. 원인을 끝까지 파악하고, 서비스를 멈추지 않고 고칩니다</title>
+  <rect x="1" y="1" width="1198" height="358" rx="16" fill="#0D1117" stroke="#3D444D" stroke-width="2"/>
+  <text x="56" y="98" font-size="60" font-weight="700" fill="#F0F6FC">박유한<tspan dx="20" font-size="30" font-weight="400" fill="#9198A1">Yuhan Park</tspan></text>
+  <text x="1144" y="94" font-size="28" font-weight="600" text-anchor="end" fill="#00ADD8">Backend Developer · Go</text>
+  <text x="56" y="160" font-size="30" fill="#F0F6FC">원인을 끝까지 파악하고, 서비스를 멈추지 않고 고칩니다</text>
+  <line x1="56" y1="208" x2="1144" y2="208" stroke="#3D444D" stroke-width="2"/>
+  <text x="56" y="258" font-size="24" fill="#9198A1">회원 이력 조회 p50</text>
+  <text x="56" y="312" font-size="40" font-weight="700" fill="#00ADD8"><tspan font-size="28" font-weight="400" fill="#9198A1">1.2s → </tspan>7~8ms</text>
+  <text x="420" y="258" font-size="24" fill="#9198A1">매장소식 목록 쿼리</text>
+  <text x="420" y="312" font-size="40" font-weight="700" fill="#00ADD8"><tspan font-size="28" font-weight="400" fill="#9198A1">5.27s → </tspan>4.4ms</text>
+  <text x="784" y="258" font-size="24" fill="#9198A1">캠페인 목록 이미지</text>
+  <text x="784" y="312" font-size="40" font-weight="700" fill="#00ADD8"><tspan font-size="28" font-weight="400" fill="#9198A1">3.21MB → </tspan>270KB</text>
+</svg>
